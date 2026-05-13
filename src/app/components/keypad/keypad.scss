@@ -1,0 +1,48 @@
+.keypad {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fila {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  height: 64px;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.3rem;
+  font-family: monospace;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.1s;
+
+  &:active {
+    transform: scale(0.92);
+    opacity: 0.8;
+  }
+
+  &--numero, &--cero {
+    background: #0f3460;
+    color: #ffffff;
+  }
+
+  &--funcion {
+    background: #533483;
+    color: #ffffff;
+  }
+
+  &--operador {
+    background: #e94560;
+    color: #ffffff;
+  }
+
+  &--igual {
+    background: #4ecca3;
+    color: #1a1a2e;
+    font-weight: 600;
+  }
+}

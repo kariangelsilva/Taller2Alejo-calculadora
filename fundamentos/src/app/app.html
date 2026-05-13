@@ -1,0 +1,20 @@
+<!--
+Interpolación {{ <expresion> }}
+<h1>{{ name }}</h1>
+<h1>{{ 10 + 10 }}</h1>
+<h1>{{ edad >= 18 ? 'Es mayor de edad' : 'Es menor de edad' }}</h1>
+
+Property binding [<propiedad>]="<expresion>"
+<input [type]="tipoInput" />
+
+Event binding (<evento>)="<función>"
+<button (click)="onClick()" (mouseenter)="onMouseEnter()" (mouseleave)="onMouseLeave()">Click Me</button>
+
+<br><br><br>
+
+Two way binding [(ngModel)]="<variable>"
+<input [(ngModel)]="texto">
+<input type="checkbox" [(ngModel)]="check">
+<p>{{texto}}</p>
+-->
+<app-counter></app-counter>

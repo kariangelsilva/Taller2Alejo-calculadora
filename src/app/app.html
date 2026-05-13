@@ -1,0 +1,7 @@
+<main class="app">
+  <h1 class="titulo">Calculadora</h1>
+  <div class="calculadora">
+    <app-display [valor]="valor" [expresion]="expresion" [error]="error"></app-display>
+    <app-keypad (botonPresionado)="onBoton($event)"></app-keypad>
+  </div>
+</main>

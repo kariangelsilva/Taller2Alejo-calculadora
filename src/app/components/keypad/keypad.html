@@ -1,0 +1,10 @@
+<div class="keypad">
+  <div class="fila" *ngFor="let fila of filas">
+    <button
+      *ngFor="let boton of fila"
+      class="btn btn--{{ tipoBoton(boton) }}"
+      (click)="presionar(boton)">
+      {{ boton }}
+    </button>
+  </div>
+</div>
